@@ -2,5 +2,7 @@
 * [Planning](https://github.com/jajayongjia/FibBreaker/wiki/Planning)
 * [Analysis](https://github.com/jajayongjia/FibBreaker/wiki/Analysis)
   * [USE CASE](https://github.com/jajayongjia/FibBreaker/wiki/USE-CASE)
-  * [User Interface MockUp](https://github.com/jajayongjia/FibBreaker/wiki/User-interface-mock-up)
   * [Class diagrams](https://github.com/jajayongjia/FibBreaker/wiki/Class-diagrams)
+  * [System sequence diagrams](https://github.com/jajayongjia/FibBreaker/wiki/System-sequence-diagrams)
+* [Design](https://github.com/jajayongjia/FibBreaker/wiki/Design)
+  * [User Interface MockUp](https://github.com/jajayongjia/FibBreaker/wiki/User-interface-mock-up)
