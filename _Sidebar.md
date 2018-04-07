@@ -7,4 +7,4 @@
 * [Design](https://github.com/jajayongjia/FibBreaker/wiki/Design)
   * [User Interface MockUp](https://github.com/jajayongjia/FibBreaker/wiki/User-interface-mock-up)
   * [Story Board](https://github.com/jajayongjia/FibBreaker/wiki/Story-Board)
-  * [Communication diagrams](https://github.com/jajayongjia/FibBreaker/wiki/System-sequence-diagrams)
+  * [Communication diagrams](https://github.com/jajayongjia/FibBreaker/wiki/Communication-diagrams)
