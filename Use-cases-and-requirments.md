@@ -5,7 +5,11 @@
     3. Get previous Fibonacci result.
     4. Clear data.
     5. Get the nth Fibonacci result.
-
+  * Non-functional requirements:
+    * This application must be interesting and attractive to students.
+    * This application must be easy-to-use and user-friendly.
+    * This application should response user's action fast.
+    * User can operate this application base on their operation habit.
 
 |Use Case ID  |	A|
 | ------------- | ------------- |
