@@ -3,7 +3,7 @@
 * [Analysis](https://github.com/jajayongjia/FibBreaker/wiki/Analysis)
   * [Use Cases and Requirements](https://github.com/jajayongjia/FibBreaker/wiki/Use-cases-and-requirments)
   * [Class diagrams](https://github.com/jajayongjia/FibBreaker/wiki/Class-diagrams)
-  * [Release Plan](https://github.com/jajayongjia/FibBreaker/wiki/Release-Plan)
+  * [Release Plan](https://github.com/jajayongjia/FibBreaker/wiki/Release-Plan--Time-Table)
 * [Design](https://github.com/jajayongjia/FibBreaker/wiki/Design)
   * [User Interface MockUp](https://github.com/jajayongjia/FibBreaker/wiki/User-interface-mock-up)
   * [Story Board](https://github.com/jajayongjia/FibBreaker/wiki/Story-Board)
