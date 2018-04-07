@@ -1,3 +1,1 @@
-* Design
-
-* In this documentation, I will list my Story Board, 
+* In this documentation, I will design my user interface ,Story Board and Communication diagram.
