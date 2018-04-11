@@ -8,7 +8,7 @@
 2. Design Story Board.
 3. Design Communication diagram.
 
-#  **Part 3 - Implementation**       (Due April 8)
+#  **Part 3 - Implementation**       (Due April 10)
 1. Create User InterFace.
 2. Adopt InfinitCards Library.
 3. Create BackEnd Google Drive REST API.
