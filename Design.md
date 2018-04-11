@@ -1,1 +1,1 @@
-* In this documentation, I will design my user interface ,Story Board and Communication diagram.
+* In this documentation, I will design my user interface ,Story Board
