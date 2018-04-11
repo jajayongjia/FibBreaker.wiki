@@ -3,8 +3,6 @@
     1. Input two initial number.
     2. Get next Fibonacci result.
     3. Get previous Fibonacci result.
-    4. Clear data.
-    5. Get the nth Fibonacci result.
   * Non-functional requirements:
     * This application must be interesting and attractive to students.
     * This application must be easy-to-use and user-friendly.
@@ -60,29 +58,3 @@
 |Exceptions	|3. If it is the leftmost Fibonacci sequence number |
 ||3.1 System displays an error|
 ||3.2 Return to step 1|
-
-|Use Case ID  |	D|
-| ------------- | ------------- |
-|Use Case Name	|Clear data|
-|Participating Actors|	User|
-|Goal|	Allow user clear all data on screen re-input the initial numbers |
-|Trigger	|Click "CLEAR" button |
-|Preconditions	|User have initial number ready|
-|Post-condition	|User does not have initial number ready and the system ask for inputs|
-|Basic Flow	|1.	User click CLEAR button|
-||2.	All data are cleared and go back to the first page of this program |
-|Related Use Cases	|A|
-|Exceptions	|NONE|
-
-|Use Case ID  |	E|
-| ------------- | ------------- |
-|Use Case Name	|Get the nth Fibonacci result|
-|Participating Actors|	User|
-|Goal|	Allow user get the nth Fibonacci result |
-|Trigger	|Click the nth card image |
-|Preconditions	|User have initial number ready|
-|Post-condition	|The nth Fibonacci result displayed on screen|
-|Basic Flow	|1.	User click the nth card image|
-||2.	The nth card image displayed on screen |
-|Related Use Cases	|A|
-|Exceptions	|NONE|
